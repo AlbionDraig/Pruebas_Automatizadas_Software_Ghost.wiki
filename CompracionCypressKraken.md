@@ -16,9 +16,9 @@
 
 | **Pros**                              | **Contras**                          |
 |--------------------------------------|--------------------------------------|
-|  | No se pueden utilizar un archivo diferente al properties.json para ajustar las variables paramétricas del proceso, lo cual es problemático al manejar mucha informacion |
-|  | Solo permite un escenario por usuario y si se necesita ejecutar varios hay que crear una nueva feathure |
-|  | No permite manejar dos escenarios para el mismo usuario |
+| Kraken ofrece una sintaxis sencilla para escribir y ejecutar pruebas E2E, lo que facilita su adopción para equipos de desarrollo y pruebas. | No se pueden utilizar un archivo diferente al properties.json para ajustar las variables paramétricas del proceso, lo cual es problemático al manejar mucha informacion |
+| Kraken es compatible con una amplia gama de navegadores y plataformas, lo que permite a los equipos de pruebas garantizar la compatibilidad de sus aplicaciones en diferentes entornos. | Solo permite un escenario por usuario y si se necesita ejecutar varios hay que crear una nueva feathure |
+| Kraken ofrece una facíl ejecución de los escenarios de pruebas 2e2, lo que facilita a la agilidad de probar las pruebas implementadas | No permite manejar dos escenarios para el mismo usuario |
 |  | Difícil instalación |
 |  | No se encontró la forma de ejecutar headless |
 |  | Es difícil el trabajo en simultaneo en la herramienta por manejar los mismos archivos para los pasos y los datos paramétricos |
