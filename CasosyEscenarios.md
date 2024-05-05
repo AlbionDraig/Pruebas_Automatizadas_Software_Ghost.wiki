@@ -1,2 +1,2 @@
 # Casos y Escenarios de pruebas
-![Casos_Escenarios drawio](https://github.com/AlbionDraig/Pruebas_Automatizadas_Software_Ghost/assets/47918856/28ab9583-a8f7-4853-8f50-76912e9bbfa5)
+![Casos_Escenarios drawio](https://github.com/AlbionDraig/Pruebas_Automatizadas_Software_Ghost/assets/47918856/085e6ca6-ccfb-435a-af1b-689767563e93)
