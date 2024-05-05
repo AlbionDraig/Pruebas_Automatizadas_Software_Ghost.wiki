@@ -20,6 +20,6 @@
 |  | Solo permite un escenario por usuario y si se necesita ejecutar varios hay que crear una nueva feathure |
 |  | No permite manejar dos escenarios para el mismo usuario |
 |  | Difícil instalación |
-|  | No se encontro la forma de ejecutar headless |
-|  |  |
+|  | No se encontró la forma de ejecutar headless |
+|  | Es difícil el trabajo en simultaneo en la herramienta por manejar los mismos archivos para los pasos y los datos paramétricos |
 |  |  |
