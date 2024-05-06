@@ -8,9 +8,9 @@
 | Facilidad de realizar tareas reutilizables | Limitado a una sola instancia de ejecución |
 | Se puede ejecutar con o sin interfaz gráfica | No tiene soporte para muchos navegadores |
 | Se pueden visualizar los pasos de la ejecución cuando se ejecuta con interfaz gráfica | No permite la automatización de aplicativos en movlies |
-|  |  |
-|  |  |
-|  |  |
+| Cypress maneja una arquitectura moderna y entendible para realizar pruebas e2e | No se puede fiar de los elementos escogidos para crear los pasos de los casos de pruebas dado que pueden ser variantes y hace que genere error. |
+| Proporciona una realimentación en tiempo real durante la ejecución de los escenarios de pruebas indicando si fue exitoso o fallido | Deben tener un gra conocimiento de Javascript sy quiere implementar los escenarios de pruebas |
+| Cypress proporciona capacidades en control y depuración de los escenarios de prueba, por ejemplo la capacidad de pausar o renaudar las pruebas, tambien tiene la capacidad de capturar pantalla y hacer videos.  |  Es una herramienta de código cerrado con su propio ecosistema y API. donde limita la flexibilidad y la capacidad de personalización en comparación de otras herramientas|
 
 ## Kraken
 
