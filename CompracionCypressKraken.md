@@ -17,7 +17,7 @@
 | **Pros**                              | **Contras**                          |
 |--------------------------------------|--------------------------------------|
 | Ofrece una sintaxis sencilla para escribir y ejecutar pruebas E2E basadas en BDT, lo que facilita su adopción para equipos de desarrollo y pruebas. | No se pueden utilizar un archivo diferente al properties.json para ajustar las variables paramétricas del proceso, lo cual es problemático al manejar mucha información |
-| Ofrece una fácil de entender y ejecutar de los escenarios de pruebas E2E, lo que facilita a la agilidad de probar las pruebas implementadas | Solo permite un escenario por usuario y si se necesita ejecutar varios hay que crear una nueva feathure |
+| Ofrece una opcion fácil de entender y ejecutar de los escenarios de pruebas E2E, lo que facilita a la agilidad de probar las pruebas implementadas | Solo permite un escenario por usuario y si se necesita ejecutar varios hay que crear una nueva feathure |
 |  | No permite manejar dos escenarios para el mismo usuario |
 |  | Difícil instalación |
 |  | Poca documentación, por ejemplo, no se encontró la forma de ejecutar headless |
