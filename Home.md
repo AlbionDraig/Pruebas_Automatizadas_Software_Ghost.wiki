@@ -15,3 +15,5 @@
 [Casos y Escenarios de pruebas](CasosyEscenariosRegresion)
 
 [Comparación entre Resemble y Backstop](CompracionResembleBackstop)
+
+[Resultados](ResultadosVRT)
