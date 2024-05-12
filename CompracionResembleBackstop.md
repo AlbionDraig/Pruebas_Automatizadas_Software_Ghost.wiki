@@ -4,11 +4,10 @@
 
 | **Pros**                            | **Contras**                           |
 |------------------------------------|---------------------------------------|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Cuenta con una comparación visual precisa dado a su algoritmo para comparar imágenes web pixel a pixel, lo que permite detectar incluso sutiles cambios en la apariencia de una interfaz web.| Su implementación es muy estáticas, dado que se debe definir los escenarios y la ruta absoluta donde se encuentra las imágenes para ser comparadas  |
+| Soportar multiples formatos de imagen comunes como JPEG, PNG y GIF | Se afecta su rendimiento cuando tiene que comparar grandes cantidades de imágenes  |
+| Resemble puede ser personalizable dado  que ofrece las opciones para ajustar la sensibilidad de la comparación visual, lo que permite adaptar a las especificaciones requeridas. | Puede tener dificultades para detectar cambios en elementos dinámicos de la interfaz que no se encuentre en las imágenes que se tiene de referencia. |
+| Resemble da la opción de implementar por un html un reporte personalizable que indique la comparación de imágenes en los escenarios probados |  Dado que estas pruebas de regresión están basados en comparación visual, es desgastante las actualizaciones de las imágenes de referencia y ajustar los criterios de comparación|
 
 ## Backstop
 
