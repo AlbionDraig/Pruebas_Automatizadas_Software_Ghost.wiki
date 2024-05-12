@@ -13,8 +13,8 @@
 
 | **Pros**                              | **Contras**                          |
 |--------------------------------------|--------------------------------------|
-| Facil instalacion y ejecucion,  |Depende del navegador, por lo que no se puede ajustar nativamente para las carpetas de iamgenes de entrada sino toca pasarlas como rutas al navegador Web  |
-| Configurable para diferentes tipos de escenarios. |  No se puede ajusta las imagenes a validar antes de ejecutar el test por lo que toca hacer pasos adicionales para generar el reporte.|
-|  |No limpia la informacion, despues o antes de cada ejecucion, lo que genera muchos archivos residual.  |
-|  |  |
+| Facil instalación y ejecución,  |Depende del navegador, por lo que no se puede ajustar nativamente para las carpetas de imágenes de entrada sino toca pasarlas como rutas al navegador Web  |
+| Configurable para diferentes tipos de escenarios. |  No se puede ajusta las imágenes a validar antes de ejecutar el test por lo que toca hacer pasos adicionales para generar el reporte.|
+|Entrega de informe detallado y de fácil interpretación de las imágenes comparadas  |No limpia la información, después o antes de cada ejecución, lo que genera muchos archivos residual.  |
+| Permite interactuar directamente con el navegador para hacer comparaciones sencillas |  Solo permite comparar un par de imágenes a la vez.|
 |  |  |
