@@ -17,3 +17,7 @@
 [Comparación entre Resemble y Backstop](CompracionResembleBackstop)
 
 [Resultados VRT Drive](ResultadosVRT)
+
+## Generacion de datos 
+
+[Estrategia Usadas](EstrategiasGeneracionDatos)
