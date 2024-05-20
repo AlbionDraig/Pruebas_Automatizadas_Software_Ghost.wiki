@@ -1,5 +1,11 @@
 # Estrategia de generación de datos
 
+## Recomendaciones
+
+1. Algunos casos son susceptibles a fallar. Se recomienda que antes de ejecutar una prueba fallida, se valide en Ghost que la información base esté incluida en el despliegue o que no haya ninguna información (posts, tags, usuarios, etc.).
+2. En ocasiones, se genera un fallo por realizar una gran cantidad de inicios de sesión por hora. Se recomienda validar si los fallos se deben a esta casuística. Recomendamos desplegar nuevamente Ghost para evitar el tiempo de espera que establece Ghost para volver a acceder.
+3. Algunos casos pueden fallar por la naturaleza dinámica de la información, por lo que se recomienda ejecutar la prueba varias veces.
+
 ## Descripción de los Escenarios de las Pruebas desarrollador en Cypress
 
 | **No. Escenario** | **Nombre**                | **Herramienta de datos a-priori** | **Herramienta de datos (pseudo) aleatorios** | **Herramienta de datos aleatorios** | **Descripción**                                                     |
