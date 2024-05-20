@@ -1,5 +1,8 @@
 # Estrategia de generación de datos
 
+## Nota
+- Se aplica la entrega proporcional a los 3 integrantes que conforman el `Equipo 12`.
+
 ## Recomendaciones
 
 1. Algunos casos son susceptibles a fallar. Se recomienda que antes de ejecutar una prueba fallida, se valide en Ghost que la información base esté incluida en el despliegue o que no haya ninguna información (posts, tags, usuarios, etc.).
