@@ -23,3 +23,7 @@
 [Estrategia Usadas](EstrategiasGeneracionDatos)
 
 [Comparación entre Faker y Mockaroo](CompracionFakerMockaroo)
+
+## Entrega final 
+
+[Inventario de pruebas manuales exploratorias]
