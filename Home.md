@@ -12,7 +12,7 @@
 
 [Video de explicacion](https://uniandes-my.sharepoint.com/:v:/g/personal/s_gutierrezb_uniandes_edu_co/ESSNl5j6PpZFrYqhYXt6iucBmiGFSk-sA9uCzlitFQCTpA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iQp9CJ)
 
-[Casos y Escenarios de pruebas](CasosyEscenariosRegresion)
+[Casos y Escenarios de pruebas](InventarioPruebasManualesExploratoriasSemana1)
 
 [Comparación entre Resemble y Backstop](CompracionResembleBackstop)
 
