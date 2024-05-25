@@ -21,3 +21,4 @@
 ## Generacion de datos 
 
 [Estrategia Usadas](EstrategiasGeneracionDatos)
+[Comparación entre Faker y Mockaroo](CompracionFakerMockaroo)
