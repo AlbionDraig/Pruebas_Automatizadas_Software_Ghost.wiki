@@ -27,6 +27,8 @@
 ## Entrega final 
 [Carpeta OneDrive Con estrategia e inventarios](https://uniandes-my.sharepoint.com/:f:/g/personal/s_gutierrezb_uniandes_edu_co/EgOuySU1v6ZMgu3UKTpcEYwBsFxNjZvYuVKxdIksYmGp8Q)
 
+[Video Estrategia](https://uniandes-my.sharepoint.com/:v:/g/personal/s_gutierrezb_uniandes_edu_co/EdMfBJ3dsrFDpCnv_tSF5zcBWZfpn75YeUqXAbfIMfRADg?e=5GQBO4)
+
 [Inventario de pruebas manuales exploratorias](InventarioPruebasManualesExploratoriasSemana1)
 
 [Retrospectiva](RetrospectivaDAKI)
