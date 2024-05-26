@@ -1,5 +1,6 @@
 **Inventario de Pruebas Exploratorias
 Consulte el archivo excel para mas detalles y enlaces a los videos adjunto en la wiki.
+https://uniandes-my.sharepoint.com/:f:/g/personal/s_gutierrezb_uniandes_edu_co/EgOuySU1v6ZMgu3UKTpcEYwBsFxNjZvYuVKxdIksYmGp8Q
 |Identificador Prueba|Funcionalidad|Requerimiento|Tipo de Escenario|Nombre de escenario|Enlace video prueba|Issue|
 |-------|--------|---------|-----------|--------|---------|-----------|
 |PE-001|Login|Funcional|Positivo|Inicio de sesión|Ver link en excel||
