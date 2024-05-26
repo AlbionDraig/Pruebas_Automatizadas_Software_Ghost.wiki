@@ -1,4 +1,5 @@
 **Inventario de Pruebas Exploratorias
+Consulte el archivo excel para mas detalles y enlaces a los videos adjunto en la wiki.
 |Identificador Prueba|Funcionalidad|Requerimiento|Tipo de Escenario|Nombre de escenario|Enlace video prueba|Issue|
 |-------|--------|---------|-----------|--------|---------|-----------|
 |PE-001|Login|Funcional|Positivo|Inicio de sesión|Ver link en excel||
