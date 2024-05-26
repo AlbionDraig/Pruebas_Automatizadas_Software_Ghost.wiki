@@ -3,6 +3,8 @@
 ## Mural
 [Link](https://app.mural.co/t/pas9543/m/pas9543/1716673955528/c7fab5c3e43b32e5337c3bbbaa69e372c12e83dc?sender=u4b3b7619d20bd53f81592091)
 
+![image](https://github.com/AlbionDraig/Pruebas_Automatizadas_Software_Ghost/assets/47918856/25a7e449-fbbc-4ca9-b4c1-9be72cbb2249)
+
 ## Resumen General por Categoría
 
 ### DROP
