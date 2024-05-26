@@ -28,3 +28,5 @@
 [Carpeta OneDrive Con estrategia e inventarios](https://uniandes-my.sharepoint.com/:f:/g/personal/s_gutierrezb_uniandes_edu_co/EgOuySU1v6ZMgu3UKTpcEYwBsFxNjZvYuVKxdIksYmGp8Q)
 
 [Inventario de pruebas manuales exploratorias](InventarioPruebasManualesExploratoriasSemana1)
+
+[Retrspectiva](RetrospectivaDAKI)
