@@ -29,4 +29,4 @@
 
 [Inventario de pruebas manuales exploratorias](InventarioPruebasManualesExploratoriasSemana1)
 
-[Retrspectiva](RetrospectivaDAKI)
+[Retrospectiva](RetrospectivaDAKI)
